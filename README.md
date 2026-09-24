@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hey, I'm Sayali 👋
 
-<!--
-**Sayali200509/Sayali200509** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineering student building **Frontend & Full-Stack web applications**.
 
-Here are some ideas to get you started:
+I enjoy turning ideas and designs into **responsive, accessible, and practical web experiences**.  
+Currently focused on **JavaScript, React.js, Node.js, APIs, and full-stack development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:**  
+HTML5 · CSS3 · JavaScript · React.js · Angular.js
+
+**Backend:**  
+Node.js · Express.js · REST APIs · SQL
+
+**Tools:**  
+Git · GitHub · Figma · Vercel
+
+---
+
+## 🚀 Featured Project
+
+### ProcureMax
+
+**Industrial Procurement Management System**
+
+A full-stack web application for managing procurement workflows such as:
+
+- Purchase Orders
+- Suppliers
+- Inventory
+- Procurement workflows
+- Responsive dashboards
+
+**Tech:** React.js · Node.js · Express.js · SQL
+
+---
+
+## 🌱 Currently Learning
+
+- Full-Stack Development
+- Advanced JavaScript & React
+- Backend Development
+- Software Testing
+- DevOps
+- AI Engineering
+
+---
+
+## 📌 What I Like Building
+
+- Responsive web applications
+- Frontend interfaces from Figma designs
+- Full-stack applications
+- API-driven applications
+- Accessible and user-friendly interfaces
+
+---
+
+## 🔗 Connect With Me
+
+📧 **Email:** sayaliakhade45@gmail.com  
+💼 **LinkedIn:** [linkedin.com/in/sayali-akhade](https://www.linkedin.com/in/sayali-akhade)
+
+---
+
+⭐ Thanks for visiting my profile!
