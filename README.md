@@ -13,7 +13,8 @@ Currently focused on **JavaScript, React.js, Node.js, APIs, and full-stack devel
 HTML5 · CSS3 · JavaScript · React.js · Angular.js
 
 **Backend:**  
-Node.js · Express.js · REST APIs · SQL
+Node.js · Express.js · REST APIs · SQL .mongoDB
+
 
 **Tools:**  
 Git · GitHub · Figma · Vercel
