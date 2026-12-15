@@ -13,11 +13,11 @@ Currently focused on **JavaScript, React.js, Node.js, APIs, and full-stack devel
 HTML5 · CSS3 · JavaScript · React.js · Angular.js
 
 **Backend:**  
-Node.js · Express.js · REST APIs · SQL .mongoDB
+Node.js · Express.js · REST APIs · SQL .mongoDB .FastAPI
 
 
 **Tools:**  
-Git · GitHub · Figma · Vercel
+Git · GitHub · Figma · Vercel.Selenium webdiver.Selenium IDE
 
 ---
 
@@ -35,21 +35,17 @@ A full-stack web application for managing procurement workflows such as:
 - Procurement workflows
 - Responsive dashboards
 
-**Tech:** React.js · Node.js · Express.js · SQL
+**Tech:** React.js · Node.js  · SQLite
 
 ---
-
 ## 🌱 Currently Learning
 
 - Full-Stack Development
 - Advanced JavaScript & React
 - Backend Development
 - Software Testing
-- DevOps
 - AI Engineering
-
 ---
-
 ## 📌 What I Like Building
 
 - Responsive web applications
@@ -57,7 +53,6 @@ A full-stack web application for managing procurement workflows such as:
 - Full-stack applications
 - API-driven applications
 - Accessible and user-friendly interfaces
-
 ---
 
 ## 🔗 Connect With Me
